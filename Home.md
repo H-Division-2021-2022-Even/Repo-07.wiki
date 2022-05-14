@@ -13,6 +13,10 @@
 ## GUIDE: Mr. Prashant Udapudi
 
 # Pertinent Information Gathering
+
+## Introduction
+A course by name “Engineering Exploration” is introduced in the curriculum for active and collaborative learning pedagogical practices. Through this course students engineering explore engineering and get exposed to Engineering Design Process, Multi-disciplinary nature of engineering, problem solving, data analysis, Team Building, Professional Ethics, Sustainability and Project Management.
+
 ## NEED STATEMENT
 An Industry is in need of a bot which can deliver different items to employees and workers.
 
