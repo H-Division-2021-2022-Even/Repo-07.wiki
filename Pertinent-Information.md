@@ -1,1 +1,3 @@
-[Pertinent Information Sheet ](https://docs.google.com/spreadsheets/d/1Q5CoICC7OmtJm7f5ZRPcNNZ4zZ-_clH5/edit#gid=804650339)
+| Sl no. | Components | Working principle | Images |
+|--------|------------|-------------------|--------|
+|1| Battery | An electric battery is a source of electric power consisting of one or more electrochemical cells with external connections for powering electrical devices.| 
