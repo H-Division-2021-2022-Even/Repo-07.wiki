@@ -31,6 +31,11 @@
 |8|Alert when the bot has reached|![WhatsApp Image 2022-05-18 at 12 05 41 PM](https://user-images.githubusercontent.com/105148107/169854121-0e24aa4a-cd28-462e-8a9a-3ec68a57175e.jpg)APP|![Camera](https://user-images.githubusercontent.com/105148107/169854199-4a016275-6fdc-4c2b-b020-cdb547d67ddc.jpg)Camera|Manually check the arrival of the bot |![Voice alert](https://user-images.githubusercontent.com/105148107/169854294-55ac3333-2f67-45d8-97a7-bef1be4072c3.jpg)voice system|![Buzzer](https://user-images.githubusercontent.com/105148107/169854352-efcd2abe-a36d-445b-bbef-c0c17850184d.jpg)Buzzer|
 |9|Alert after coming back|Alert the user on the app after returning back |![led2](https://user-images.githubusercontent.com/105148107/169854516-045d17dd-1f2c-43fd-be37-b62bc457385f.jpg)Display screen|![Buzzer](https://user-images.githubusercontent.com/105148107/169854588-3e6f4f45-4d78-4e4b-a48c-a791fbfc9d55.jpg)Buzzer|Manually check the returning of the bot |![Voice alert](https://user-images.githubusercontent.com/105148107/169854893-ebddbaa1-efb7-485b-ab0e-e6aa050aad17.jpg)Voice alert|
 
+## Function Tree
+
+
+![funxn tree](https://user-images.githubusercontent.com/105148107/169855463-7147e7a0-23de-4145-bec2-6ea1422300eb.png)
+
 
 
 
