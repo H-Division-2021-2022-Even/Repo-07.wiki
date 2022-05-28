@@ -93,3 +93,12 @@ TOTAL||89|78|35|63|0|
 ||INSTALLATION|10|Its compact and easy design makes it more easily installable|
 ||AESTHETICS|10|Its simple and elegant design makes it good looking|
 ||MAINTAINANCE|6|Its is easy to maintain|
+
+## FUNCTION CLUSTER
+|Delivery System | Security Unit | Sensing Unit |Alerting Unit |
+|----------------|---------------|--------------|--------------|
+|Open Lid|Display Distance |Locking the lid after gaining particular speed|Alert the stop of the motion|
+|Check the load limit|Display distance which could be Covered with the remaining charge|locking the after gaining particular speed|Alert the start of the motion|
+|Asking using for the destination|||get back to the starting point of delivering the item|
+|Unlocking the lid after reaching the destination|||Alert the user regarding the hurdles|
+
