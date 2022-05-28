@@ -23,27 +23,27 @@ In an art craft supply store ,there is a need for a machine that can different s
 |15|What should be the material used to make the bot?|Mild steel|yes|
 |16|Do you want us to give importance to aesthetics?|yes||yes|
 
-OBJECTIVES:
-*The colour of the bot should be mat-black.
-*There should be a security system.
-*The material used to make the bot should be mild steel.
-PROBLEM DEFINITION OF OBJECTIVES:
+### OBJECTIVES:
+*The colour of the bot should be mat-black.  
+*There should be a security system.  
+*The material used to make the bot should be mild steel.  
+### PROBLEM DEFINITION OF OBJECTIVES:
 Design an item delivery bot of mild steel body of mat black colour ,which should also have a security system.
 
-FUNCTIONS:
-*It should be remote controlled.
-*The mode of operation should be automatic.
-*It should have Alerting systems.
-*Should give importance to aesthetics.
-PROBLEM DEFINITION OF FUNCTIONS:
-The mode of control of the bot should be remote controlled, the mode of operation should be automatic, should have alerting systems too and should give importance to aesthetics.
+### FUNCTIONS:
+*It should be remote controlled.  
+*The mode of operation should be automatic.  
+*It should have Alerting systems.  
+*Should give importance to aesthetics.  
+### PROBLEM DEFINITION OF FUNCTIONS:
+The mode of control of the bot should be remote controlled, the mode of operation should be automatic, should have alerting systems too and should give importance to aesthetics.  
 
-CONSTRAINTS: 
-*The dimensions of the delivery bot should be 300*400*400 mm.
-*The budget should be 4000 INR.
-*The battery capacity should be 10hrs for single charge.
-*The speed limit of the bot should be 10km/h.
-*The maximum payload of the bot should be 3kgs.
-PROBLEM DEFINITION OF CONSTRAINTS:
-The dimensions of the delivery bot should be 300*400*400 mm ,the budget should be 4000INR ,the battery capacity must be 10hrs for single charge ,the speed limit of the bot should be 10km/h and the maximum payload of the bot should be 3kgs.
+### CONSTRAINTS: 
+*The dimensions of the delivery bot should be 300*400*400 mm.  
+*The budget should be 4000 INR.  
+*The battery capacity should be 10hrs for single charge.  
+*The speed limit of the bot should be 10km/h.  
+*The maximum payload of the bot should be 3kgs.  
+### PROBLEM DEFINITION OF CONSTRAINTS:
+The dimensions of the delivery bot should be 300*400*400 mm ,the budget should be 4000INR ,the battery capacity must be 10hrs for single charge ,the speed limit of the bot should be 10km/h and the maximum payload of the bot should be 3kgs.  
 
