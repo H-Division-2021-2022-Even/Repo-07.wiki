@@ -1,4 +1,4 @@
-#JUSTIFICATION
+## JUSTIFICATION
 |DESIGN.NO|OBJECTIVE|SCORE ALLOCATED|JUSTIFICATION FOR THE SCORE|
 |---------|---------|---------------|---------------------------|
 1|BATTERY BACKUP|14|The base of the container is dedicated to the battery|
