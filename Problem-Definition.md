@@ -47,3 +47,9 @@ The mode of control of the bot should be remote controlled, the mode of operatio
 ### PROBLEM DEFINITION OF CONSTRAINTS:
 The dimensions of the delivery bot should be 300*400*400 mm ,the budget should be 4000INR ,the battery capacity must be 10hrs for single charge ,the speed limit of the bot should be 10km/h and the maximum payload of the bot should be 3kgs.  
 
+## Problem Definition :
+Design an item delivery bot of metal body which is aesthetically good looking with dimensions 300*400*400mm .The battery capacity should be 10 hrs for single charge.Maximum speed limit is 10kmph.The maximum payload of the bot should be 3kgs and should be remote controlled. It should have alerting and security system. Budget for this project is 4000 INR. 
+
+
+
+
