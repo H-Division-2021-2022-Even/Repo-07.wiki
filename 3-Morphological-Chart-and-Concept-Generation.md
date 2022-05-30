@@ -34,13 +34,14 @@
 ## Function Tree
 
 
-![funxn tree](https://user-images.githubusercontent.com/105148107/169855463-7147e7a0-23de-4145-bec2-6ea1422300eb.png)
 
 
 
 
 
 
+
+![Function Tree](https://user-images.githubusercontent.com/105148107/170943440-d524c00d-58e0-44b9-8647-870f63f6cefa.jpg)
 
 
 
