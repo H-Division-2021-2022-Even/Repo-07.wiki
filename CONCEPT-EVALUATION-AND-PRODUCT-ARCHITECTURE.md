@@ -94,7 +94,8 @@ TOTAL||89|78|35|63|0|
 ||AESTHETICS|10|Its simple and elegant design makes it good looking|
 ||MAINTAINANCE|6|Its is easy to maintain|
 
-## FUNCTION CLUSTER
+## Product Architecture
+### FUNCTION CLUSTER
 |Delivery System | Security Unit | Sensing Unit |Alerting Unit |
 |----------------|---------------|--------------|--------------|
 |Open Lid|Display Distance |Locking the lid after gaining particular speed|Alert the stop of the motion|
