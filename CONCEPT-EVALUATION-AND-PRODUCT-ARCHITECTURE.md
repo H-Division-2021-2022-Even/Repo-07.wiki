@@ -1,9 +1,4 @@
-## Selected Design 
-
-![bot](https://user-images.githubusercontent.com/105148107/170945359-5d19f641-0d09-40d3-a3ac-8c2a43cff7a7.jpeg)
-
-
-## SUBSYSTEM LIST
+ ## SUBSYSTEM LIST
   |SL.NO|Subsystem|
   |-------|-------|
    1|Delivery unit|
@@ -12,7 +7,7 @@
    4|alerting unit|
   
 
-##5.5 SUBSYSTEM INTERACTIONS
+## SUBSYSTEM INTERACTIONS
 
 |Subsystem 1|Subsystem 2|Subsystem 3|Subsystem 4|
 |-----------|-----------|-----------|-----------|
@@ -42,7 +37,7 @@ Material|-|-|-|
 
 
 
-##5.1PUGH CHART
+## PUGH CHART
 
 |DESIGN OBJECTIVES|WEIGHTS|DESIGN-1|DESIGN-2|DESIGN-3|DESIGN-4|DESIGN-5|
 |-----------------|-------|--------|--------|--------|--------|--------|
@@ -59,7 +54,7 @@ SCORE(+)||105|78|50|64|0|
 SCORE(-)||0|0|-15|-8|0|
 TOTAL||89|78|35|63|0|
 
-##5.2 JUSTIFICATION
+## JUSTIFICATION
 |DESIGN.NO|OBJECTIVE|SCORE ALLOCATED|JUSTIFICATION FOR THE SCORE|
 |---------|---------|---------------|---------------------------|
 1|BATTERY BACKUP|14|The base of the container is dedicated to the battery|
@@ -75,8 +70,8 @@ TOTAL||89|78|35|63|0|
 ||EASE OF USE|10|Its simple and cuboidal body makes it the most portable design |
 ||PORTABLITY|10|Its tiny and makes it the most portable design|
 ||COST EFFECTIVE|7|Its simple and elegant design makes it cost effective|
-||SAFETY|8||
-||SPACE|16||
+||SAFETY|8|The sensors used are user friendly and are not harmful for humans|
+||SPACE|16|The top of the bot is dedicated for space, hence has more space compared to the datum|
 ||INSTALLATION|5|Its simple and easy design makes it more easily installable|
 ||AESTHETICS|5|Its unique and elegant design makes it good looking|
 ||MAINTAINANCE|6|Its is easy to maintain|
@@ -84,7 +79,7 @@ TOTAL||89|78|35|63|0|
 ||EASE OF USE|7|Its roller type lid is easy to operate|
 ||PORTABLITY|10|Its simple makes it the most portable design|
 ||COST EFFECTIVE|7|Its simple and elegant design makes it cost effective|
-||SAFETY|0||
+||SAFETY|0|The sensors used are user friendly and are not harmful for humans|
 ||SPACE |-8|Its compact design allows less space to store the user's items|
 ||INSTALLATION|10|Its compact and easy design makes it more easily installable|
 ||AESTHETICS|10|Its simple and elegant design makes it good looking|
@@ -93,14 +88,14 @@ TOTAL||89|78|35|63|0|
 ||EASE OF USE|14|The sliding lids makes operation easy for the users|
 ||PORTABLITY|10|Its compact design allows less space to store the user's items|
 ||COST EFFECTIVE|7|Its simple and elegant design makes it cost effective|
-||SAFETY|0||
+||SAFETY|0|The sensors used are user friendly and are not harmful for humans|
 ||SPACE|-8|Its compact design allows less space to store the user's items|
 ||INSTALLATION|10|Its compact and easy design makes it more easily installable|
 ||AESTHETICS|10|Its simple and elegant design makes it good looking|
 ||MAINTAINANCE|6|Its is easy to maintain|
 
-##5.3Product Architecture
-
+## Product Architecture
+### FUNCTION CLUSTER
 |Delivery System | Security Unit | Sensing Unit |Alerting Unit |
 |----------------|---------------|--------------|--------------|
 |Open Lid|Display Distance |Locking the lid after gaining particular speed|Alert the stop of the motion|
