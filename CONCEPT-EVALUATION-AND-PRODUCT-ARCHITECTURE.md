@@ -1,4 +1,9 @@
- ## SUBSYSTEM LIST
+## Selected Design 
+
+![bot](https://user-images.githubusercontent.com/105148107/170945359-5d19f641-0d09-40d3-a3ac-8c2a43cff7a7.jpeg)
+
+
+## SUBSYSTEM LIST
   |SL.NO|Subsystem|
   |-------|-------|
    1|Delivery unit|
@@ -7,7 +12,7 @@
    4|alerting unit|
   
 
-## SUBSYSTEM INTERACTIONS
+##5.5 SUBSYSTEM INTERACTIONS
 
 |Subsystem 1|Subsystem 2|Subsystem 3|Subsystem 4|
 |-----------|-----------|-----------|-----------|
@@ -37,7 +42,7 @@ Material|-|-|-|
 
 
 
-## PUGH CHART
+##5.1PUGH CHART
 
 |DESIGN OBJECTIVES|WEIGHTS|DESIGN-1|DESIGN-2|DESIGN-3|DESIGN-4|DESIGN-5|
 |-----------------|-------|--------|--------|--------|--------|--------|
@@ -54,7 +59,7 @@ SCORE(+)||105|78|50|64|0|
 SCORE(-)||0|0|-15|-8|0|
 TOTAL||89|78|35|63|0|
 
-## JUSTIFICATION
+##5.2 JUSTIFICATION
 |DESIGN.NO|OBJECTIVE|SCORE ALLOCATED|JUSTIFICATION FOR THE SCORE|
 |---------|---------|---------------|---------------------------|
 1|BATTERY BACKUP|14|The base of the container is dedicated to the battery|
@@ -94,8 +99,8 @@ TOTAL||89|78|35|63|0|
 ||AESTHETICS|10|Its simple and elegant design makes it good looking|
 ||MAINTAINANCE|6|Its is easy to maintain|
 
-## Product Architecture
-### FUNCTION CLUSTER
+##5.3Product Architecture
+
 |Delivery System | Security Unit | Sensing Unit |Alerting Unit |
 |----------------|---------------|--------------|--------------|
 |Open Lid|Display Distance |Locking the lid after gaining particular speed|Alert the stop of the motion|
