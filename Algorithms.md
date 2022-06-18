@@ -34,37 +34,38 @@
 |Name of the Algorithms: WEIGHT SENSING |
 |------------------------------|
 |Step 1: Start|
-|Step 2: Power on the machine|
+|Step 2: Power on|
 |Step 3: Open the lid|
 |Step 4: Check the load|
-|Step 5: Read the load|
-|Step 6: If Load > 1kg Display green indication, else make beep sound
-|Step 7: Stop|
+|Step 5: If Load < 1kg Display green indication, else beep |
+|Step 6: Stop|
 
 |Name of the Algorithms: DESTINATION|
 |-----------------------------------|
 |Step 1: Start|
 |Step 2: Read Destination|
 |Step 3: Lock the lid|
-|Step 4: Ask User permission to start|
-|Step 5: If user's permission is yes start the motion, else access is denied|
+|Step 4: Ask User's permission to start|
+|Step 5: If user's permission is yes start the motion, else access denied|
+|Step 6: Stop|
+
+|Name of the Algorithms: OBSTACLES DETECTION|
+|---------------------------------|
+|Step 1: Start|
+|Step 2: If obstacle detected alert (Go to step 3), else continue (Go to step 5)|
+|step 3: Wait for 5 seconds|
+|Step 4: Take different path|
+|Step 5: If destination reached alert, else continue|
 |Step 6: Stop|
 
 |Name of the Algorithms: READ OTP|
 |---------------------------------|
 |Step 1: Start|
 |Step 2: Read the OTP|
-|Step 3: If sender OTP is equal to receiver OTP (Go to Step 4) Unlock the lid, else access denied|
+|Step 3: If sender's OTP is equal to receiver's OTP  Unlock the lid (Go to Step 4), else access denied|
 |Step 4: Load Sensor Activated|
-|Step 5: If load < 0.1 Ask user for permission to close the lid, else ask user to unload|
-|Step 6: Return|
+|step 5:Ask user's permission to close the lid|
+|Step 5: If load < 0.1 Ask close the lid, else request the user to unload|
+|Step 6: Return to starting point|
 |Step 7: Stop|
 
-|Name of the Algorithms: OBSTACLES DETECTION|
-|---------------------------------|
-|Step 1: Start|
-|Step 2: If obstacle comes alert (Go to step 3), else continue (Go to step 5)|
-|step 3: Wait for 5 seconds|
-|Step 4: Take different path|
-|Step 5: If destination reached alert, else continue|
-|Step 6: Stop|
