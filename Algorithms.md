@@ -1,3 +1,15 @@
+## Flow Charts
+![FC_1](https://user-images.githubusercontent.com/105148107/174419816-c0670a7f-1f88-4d19-8bd2-69193c645cf4.jpg)
+
+![FC_2](https://user-images.githubusercontent.com/105148107/174419821-9d6b5972-e2a2-4275-b373-df387f5cd374.jpg)
+
+![FC_3](https://user-images.githubusercontent.com/105148107/174419824-b08b5007-b00b-4ee1-a006-cb8b84ccf0bf.jpg)
+
+![FC_4](https://user-images.githubusercontent.com/105148107/174419827-f26faa91-a1d5-4e80-b832-15c0c7830a22.jpg)
+
+
+## Algorithms
+
 |Name of the Algorithms: WEIGHT|
 |------------------------------|
 |Step 1: Start|
