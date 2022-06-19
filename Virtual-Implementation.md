@@ -1,3 +1,34 @@
+## 3D Model
+
+### CASE 
+
+### BASE 
+
+### LID
+
+
+### CHASSIS 
+
+### WHEELS 
+
+### DUAL SHAFT BLDC
+
+
+### WHEEL AXILS 
+
+
+### WHEEL ARRANGEMENT 
+
+### INNER BOX 
+
+### CLAMP
+
+### COVER FOR SLOTS 
+
+### FINAL WHEEL ARRANGEMENT 
+
+
+
 ## Circuit Diagrams 
 
 ### Sensing Load 
