@@ -1,31 +1,41 @@
 ## 3D Model
 
 ### CASE 
+![case](https://user-images.githubusercontent.com/105162595/174498134-faac59a1-ce7a-4886-a02f-18c4d7707e42.png)
 
-### BASE 
+### BASE
+ ![base](https://user-images.githubusercontent.com/105162595/174498144-a3cc2caf-da28-4660-ae84-5e61f2f38a8b.png)
 
 ### LID
-
+![lid](https://user-images.githubusercontent.com/105162595/174498159-3f94c82d-20fb-4c7d-98c1-9cca38d2047f.png)
 
 ### CHASSIS 
+![chassis](https://user-images.githubusercontent.com/105162595/174498167-359b9e80-f023-471e-9347-29570f6f222b.png)
 
 ### WHEELS 
+![wheels](https://user-images.githubusercontent.com/105162595/174498176-c384a5c7-e809-4d95-9699-c8bb669950fc.png)
 
 ### DUAL SHAFT BLDC
-
+![Motor](https://user-images.githubusercontent.com/105162595/174498188-22b93a52-4279-4993-9834-f937e0078af1.png)
 
 ### WHEEL AXILS 
-
+![Axialfinal](https://user-images.githubusercontent.com/105162595/174498195-fa7b6d4d-6c9c-4890-bcc6-246b22fd18bb.png)
 
 ### WHEEL ARRANGEMENT 
+![WheelsBldc](https://user-images.githubusercontent.com/105162595/174498203-9fe47995-aeb3-404f-ba23-6efe707dbaa9.png)
 
 ### INNER BOX 
+![innerbox](https://user-images.githubusercontent.com/105162595/174498210-2e2d22ec-2da8-42b1-a78f-162f9c7bf1c2.png)
 
-### CLAMP
+### CLAMPS
+![Clamp](https://user-images.githubusercontent.com/105162595/174498235-c7973cc3-c835-4c44-8c77-7f25b6da061d.png)
 
 ### COVER FOR SLOTS 
+![Cover](https://user-images.githubusercontent.com/105162595/174498245-3360b7b4-a104-4e24-ac2e-b182d6456e8b.png)
 
 ### FINAL WHEEL ARRANGEMENT 
+![finalbasewithwheels](https://user-images.githubusercontent.com/105162595/174498256-56fc91c4-1557-46d4-a7a4-3a53372adf3f.png)
+
 
 
 
